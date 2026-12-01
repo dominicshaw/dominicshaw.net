@@ -110,4 +110,24 @@ public sealed class DeploymentConfigurationTests
             workflow,
             StringComparison.Ordinal);
     }
+
+    [Fact]
+    public void Static_web_app_config_rewrites_ecuador_and_is_copied_with_the_site()
+    {
+        var repositoryRoot = TestPaths.RepositoryRoot;
+        var configPath = Path.Combine(repositoryRoot, "dominicshaw.net", "wwwroot", "staticwebapp.config.json");
+        Assert.True(File.Exists(configPath), $"Missing static web app config: {configPath}");
+
+        var config = File.ReadAllText(configPath);
+        Assert.Contains("\"route\": \"/ecuador\"", config, StringComparison.Ordinal);
+        Assert.Contains("\"route\": \"/ecuador/\"", config, StringComparison.Ordinal);
+        Assert.Contains("\"rewrite\": \"/ecuador.html\"", config, StringComparison.Ordinal);
+
+        var workflow = File.ReadAllText(Path.Combine(
+            repositoryRoot,
+            ".github",
+            "workflows",
+            "azure-static-and-function.yml"));
+        Assert.Contains("cp -R dominicshaw.net/wwwroot/. .artifacts/site/", workflow, StringComparison.Ordinal);
+    }
 }

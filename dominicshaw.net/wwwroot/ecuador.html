@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Ecuador 2024 — dominicshaw.net</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Films from our 2024 trip to Ecuador: the Amazon at Sacha Lodge, and the Galápagos.">
+
+    <link rel="stylesheet" href="/css/theme.css" type="text/css" />
+    <link rel="stylesheet" href="/css/media.css" type="text/css" />
+    <link rel="stylesheet" href="/css/font-awesome.min.css" type="text/css" />
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,600italic,400italic,800,700" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Oswald:400,700,300" rel="stylesheet" type="text/css">
+
+    <style>
+        /* Scoped layout for the unlisted Ecuador videos page.
+           Reuses the site header, typography and orange accents. */
+        .EcuadorHero,
+        .EcuadorVideos {
+            padding-left: 4%;
+            padding-right: 4%;
+        }
+
+        .EcuadorHero .Center,
+        .EcuadorVideos .Center {
+            max-width: 1100px;
+            margin: 0 auto;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .EcuadorVideos {
+            padding-top: 20px;
+            padding-bottom: 72px;
+            width: 100%;
+        }
+
+        .EcuadorVideos--amazon {
+            background: #fff;
+        }
+
+        .EcuadorVideos--galapagos {
+            background: #ececec;
+        }
+
+        .EcuadorVideos h3 {
+            font-size: 24px;
+            color: #000;
+            margin: 0 0 8px 0;
+            text-transform: uppercase;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 600;
+            line-height: 29px;
+        }
+
+        .EcuadorVideos h3 span {
+            display: block;
+            padding-top: 4px;
+            font-size: 14px;
+            color: #ff9000;
+            font-weight: 400;
+            text-transform: none;
+        }
+
+        .VideoGrid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 28px;
+            margin-top: 28px;
+            text-align: left;
+        }
+
+        @media only screen and (min-width: 768px) {
+            .VideoGrid {
+                grid-template-columns: 1fr 1fr;
+                gap: 36px 28px;
+            }
+        }
+
+        .VideoCard {
+            background: #fff;
+            border: solid 1px #ececec;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+        }
+
+        .VideoFrame {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 56.25%;
+            background: #000;
+            overflow: hidden;
+        }
+
+        .VideoFrame iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .VideoMeta {
+            padding: 16px 16px 20px 16px;
+        }
+
+        .VideoMeta h4 {
+            font-size: 16px;
+            color: #222222;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 600;
+            margin: 0 0 6px 0;
+            line-height: 1.35;
+            text-transform: none;
+        }
+
+        .VideoMeta .duration {
+            display: block;
+            font-size: 13px;
+            color: #8c806e;
+            font-family: 'Open Sans', sans-serif;
+            margin-bottom: 14px;
+        }
+
+        .WatchLink {
+            padding: 11px 16px;
+            font-size: 13px;
+            color: #fff;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 600;
+            text-transform: uppercase;
+            text-decoration: none;
+            display: inline-block;
+            border: solid 1px #ff9000;
+            background: #ff9000;
+            transition: all 0.3s ease;
+        }
+
+        .WatchLink:hover {
+            background: #e3860e;
+            border-color: #e3860e;
+            color: #fff;
+        }
+
+        @media only screen and (max-width: 767px) {
+            .EcuadorHero {
+                padding-top: 88px;
+            }
+
+            .EcuadorVideos h3 {
+                font-size: 20px;
+                line-height: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="DesignHolder">
+        <div class="LayoutFrame">
+            <header>
+                <div class="Center">
+                    <div class="site-logo">
+                        <h1>
+                            <a href="/index.html"><span id="headertextbig">dominicshaw</span><span id="headertextsml">d-shaw</span>.net</a>
+                        </h1>
+                    </div>
+                    <div id="mobile_sec">
+                        <div class="mobile">
+                            <i class="fa fa-bars"></i><i class="fa fa-times"></i>
+                        </div>
+                        <div class="menumobile">
+                            <nav class="Navigation">
+                                <ul>
+                                    <li>
+                                        <a href="/index.html#home">Home</a>
+                                        <span class="menu-item-bg"></span>
+                                    </li>
+                                    <li>
+                                        <a href="/index.html#now">Now</a>
+                                        <span class="menu-item-bg"></span>
+                                    </li>
+                                    <li>
+                                        <a href="/index.html#then">Then</a>
+                                        <span class="menu-item-bg"></span>
+                                    </li>
+                                    <li>
+                                        <a href="/index.html#other">Other</a>
+                                        <span class="menu-item-bg"></span>
+                                    </li>
+                                    <li>
+                                        <a href="/index.html#contact">Contact</a>
+                                        <span class="menu-item-bg"></span>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="clear"></div>
+                </div>
+            </header>
+
+            <section class="Now_sec EcuadorHero">
+                <div class="Center">
+                    <h2>Ecuador</h2>
+                    <p>
+                        Films from our 2024 trip to Ecuador — the Amazon rainforest at Sacha Lodge, and the Galápagos.
+                    </p>
+                    <div class="Line"></div>
+                </div>
+            </section>
+
+            <section class="EcuadorVideos EcuadorVideos--amazon" id="amazon">
+                <div class="Center">
+                    <h3>The Amazon — Sacha Lodge</h3>
+                    <div class="VideoGrid">
+                        <article class="VideoCard">
+                            <div class="VideoFrame">
+                                <iframe src="https://www.youtube-nocookie.com/embed/Kwr7QZmIlVo" title="Ecuador - Amazon Rainforest @ Sacha Lodge" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            </div>
+                            <div class="VideoMeta">
+                                <h4>Ecuador - Amazon Rainforest @ Sacha Lodge</h4>
+                                <span class="duration">3:12</span>
+                                <a class="WatchLink" href="https://www.youtube.com/watch?v=Kwr7QZmIlVo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                            </div>
+                        </article>
+                        <article class="VideoCard">
+                            <div class="VideoFrame">
+                                <iframe src="https://www.youtube-nocookie.com/embed/mUcDiSM4Vwc" title="Sacha" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            </div>
+                            <div class="VideoMeta">
+                                <h4>Sacha</h4>
+                                <span class="duration">6:04</span>
+                                <a class="WatchLink" href="https://www.youtube.com/watch?v=mUcDiSM4Vwc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="EcuadorVideos EcuadorVideos--galapagos" id="galapagos">
+                <div class="Center">
+                    <h3>Galápagos &amp; Ecuador 2024</h3>
+                    <div class="VideoGrid">
+                        <article class="VideoCard">
+                            <div class="VideoFrame">
+                                <iframe src="https://www.youtube-nocookie.com/embed/ZSc9b93QsXI" title="Ecuador 2024" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            </div>
+                            <div class="VideoMeta">
+                                <h4>Ecuador 2024</h4>
+                                <span class="duration">6:06</span>
+                                <a class="WatchLink" href="https://www.youtube.com/watch?v=ZSc9b93QsXI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                            </div>
+                        </article>
+                        <article class="VideoCard">
+                            <div class="VideoFrame">
+                                <iframe src="https://www.youtube-nocookie.com/embed/sQ5rF49MDk0" title="Galápagos on the Humboldt Explorer - Ecuador 2024" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            </div>
+                            <div class="VideoMeta">
+                                <h4>Galápagos on the Humboldt Explorer - Ecuador 2024</h4>
+                                <span class="duration">2:39</span>
+                                <a class="WatchLink" href="https://www.youtube.com/watch?v=sQ5rF49MDk0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                            </div>
+                        </article>
+                        <article class="VideoCard">
+                            <div class="VideoFrame">
+                                <iframe src="https://www.youtube-nocookie.com/embed/e2tm-DthsEQ" title="Humboldt Explorer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            </div>
+                            <div class="VideoMeta">
+                                <h4>Humboldt Explorer</h4>
+                                <span class="duration">6:06</span>
+                                <a class="WatchLink" href="https://www.youtube.com/watch?v=e2tm-DthsEQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                            </div>
+                        </article>
+                        <article class="VideoCard">
+                            <div class="VideoFrame">
+                                <iframe src="https://www.youtube-nocookie.com/embed/_Xc3zlC2L-A" title="Galápagos Angel - Ecuador 2024" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            </div>
+                            <div class="VideoMeta">
+                                <h4>Galápagos Angel - Ecuador 2024</h4>
+                                <span class="duration">3:11</span>
+                                <a class="WatchLink" href="https://www.youtube.com/watch?v=_Xc3zlC2L-A" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                            </div>
+                        </article>
+                        <article class="VideoCard">
+                            <div class="VideoFrame">
+                                <iframe src="https://www.youtube-nocookie.com/embed/GKZ55dH_z7Y" title="Galapagos Angel" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            </div>
+                            <div class="VideoMeta">
+                                <h4>Galapagos Angel</h4>
+                                <span class="duration">6:07</span>
+                                <a class="WatchLink" href="https://www.youtube.com/watch?v=GKZ55dH_z7Y" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <div class="Cntr">
+                    <p>
+                        COPYRIGHT © 2016 DOMINIC SHAW; ORIGINAL TEMPLATE: <a rel="nofollow" href="http://www.templatemo.com" target="_parent">TEMPLATEMO</a>
+                    </p>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            var mobile = document.querySelector('.mobile');
+            var menu = document.querySelector('.menumobile');
+            if (mobile && menu) {
+                mobile.addEventListener('click', function () {
+                    var isHidden = window.getComputedStyle(menu).display === 'none';
+                    menu.style.display = isHidden ? 'block' : 'none';
+                    mobile.classList.toggle('closed', isHidden);
+                });
+                menu.querySelectorAll('a').forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        menu.removeAttribute('style');
+                        mobile.classList.remove('closed');
+                    });
+                });
+            }
+            window.addEventListener('scroll', function () {
+                var header = document.querySelector('header');
+                if (!header) {
+                    return;
+                }
+                header.classList.toggle('smaller', (window.pageYOffset || document.documentElement.scrollTop) > 50);
+            });
+        })();
+    </script>
+</body>
+
+</html>

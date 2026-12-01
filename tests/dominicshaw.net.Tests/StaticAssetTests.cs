@@ -72,6 +72,38 @@ public sealed partial class StaticAssetTests
         Assert.True(missing.Count == 0, "Missing or incorrectly cased static references:" + Environment.NewLine + string.Join(Environment.NewLine, missing));
     }
 
+    [Fact]
+    public void Ecuador_videos_page_is_unlisted_and_includes_every_film()
+    {
+        var webRoot = GetWebRoot();
+        var page = File.ReadAllText(Path.Combine(webRoot, "ecuador.html"));
+        var index = File.ReadAllText(Path.Combine(webRoot, "index.html"));
+
+        Assert.Contains("noindex, nofollow", page, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain("ecuador.html", index, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain("href=\"/ecuador\"", index, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain("href=\"ecuador\"", index, StringComparison.OrdinalIgnoreCase);
+        Assert.Contains("href=\"/css/theme.css\"", page, StringComparison.Ordinal);
+        Assert.Contains("href=\"/index.html\"", page, StringComparison.Ordinal);
+
+        string[] videoIds =
+        [
+            "Kwr7QZmIlVo",
+            "mUcDiSM4Vwc",
+            "ZSc9b93QsXI",
+            "sQ5rF49MDk0",
+            "e2tm-DthsEQ",
+            "_Xc3zlC2L-A",
+            "GKZ55dH_z7Y"
+        ];
+
+        foreach (var id in videoIds)
+        {
+            Assert.Contains($"youtube-nocookie.com/embed/{id}", page, StringComparison.Ordinal);
+            Assert.Contains($"watch?v={id}", page, StringComparison.Ordinal);
+        }
+    }
+
     private static IEnumerable<string> ExtractHtmlReferences(string html)
     {
         var withoutComments = HtmlCommentRegex().Replace(html, string.Empty);
