@@ -8,13 +8,6 @@
       }
     },
     {
-      "route": "/ecuador/",
-      "rewrite": "/ecuador.html",
-      "headers": {
-        "X-Robots-Tag": "noindex, nofollow"
-      }
-    },
-    {
       "route": "/ecuador.html",
       "headers": {
         "X-Robots-Tag": "noindex, nofollow"
