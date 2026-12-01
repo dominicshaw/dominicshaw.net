@@ -120,7 +120,7 @@ public sealed class DeploymentConfigurationTests
 
         var config = File.ReadAllText(configPath);
         Assert.Contains("\"route\": \"/ecuador\"", config, StringComparison.Ordinal);
-        Assert.Contains("\"route\": \"/ecuador/\"", config, StringComparison.Ordinal);
+        Assert.DoesNotContain("\"route\": \"/ecuador/\"", config, StringComparison.Ordinal);
         Assert.Contains("\"rewrite\": \"/ecuador.html\"", config, StringComparison.Ordinal);
 
         var workflow = File.ReadAllText(Path.Combine(
